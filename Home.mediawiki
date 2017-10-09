@@ -21,9 +21,11 @@ Must be
 * include small LCD to be usable standalone
 * IP67 and mount brackets for using console as industrial embeddable control panel
 * VESA mount for monitors backside (save space on table)
+* embedded battery
 
 == Applications ==
 * retro computer (required emulators for old platforms)
 * cheap portable netbook
 * industrial control panel/PLC
 * retail store equipment and banking terminals
+* smarthome controller
