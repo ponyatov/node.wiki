@@ -22,6 +22,7 @@ Must be
 * IP67 and mount brackets for using console as industrial embeddable control panel
 * VESA mount for monitors backside (save space on table)
 * embedded battery
+* mobile connectivity: WiFi/GSM/Bluetooth
 
 == Applications ==
 * retro computer (required emulators for old platforms)
