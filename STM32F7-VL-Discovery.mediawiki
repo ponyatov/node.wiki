@@ -1,4 +1,4 @@
-STM32F7VLD provides impressive hardware capabilities:
+[http://www.st.com/en/evaluation-tools/32f746gdiscovery.html STM32F7VLD] provides impressive hardware capabilities:
 * 3.7" TFT lcd, so you don't require TV/monitor, console keyboard can be used as standalone portable device
 * Ethernet so you can plug your console to Internet and LAN by wire or via WiFi micro-router without any problems
 * large developer community
