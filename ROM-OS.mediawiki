@@ -1,0 +1,4 @@
+ROM OS/monitor uses bytecode interpreter for security and stability reasons.
+VM implements double-stack Forth machine architecture, so user interface Forth too.
+
+Bytecode was selected in place of real machine code also for portability: you can write and debug your programs on any Android phone and PC under any OS.
