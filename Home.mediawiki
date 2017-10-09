@@ -26,7 +26,7 @@ Must be
 * must have VGA, HDMI and retro RCA video/audio
 
 == Applications ==
-* retro computer (required emulators for old platforms)
+* retro computer (require emulators for old platforms)
 * cheap portable netbook
 * industrial control panel/PLC
 * retail store equipment and banking terminals
