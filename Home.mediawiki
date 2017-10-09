@@ -1,8 +1,8 @@
 == About ==
 
 Retro style computer platform build on modern hardware:
-* STM32F7 VL Discovery board as core
+* [[STM32F7]] VL Discovery board as core
 * FPGA i/o extender
 * WiFi and BT modules
 * HDMI, VGA and RCA output for TV console mode
-* ROM OS (Forth)
+* [[ROM OS]] (Forth)
