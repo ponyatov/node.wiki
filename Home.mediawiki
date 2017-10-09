@@ -9,3 +9,21 @@ Retro style computer platform build on modern hardware:
 * WiFi and BT modules
 * HDMI, VGA and RCA output for TV console mode
 * [[ROM OS]] (Forth)
+
+== Console formfactor ==
+
+Final mass production device should look like ZX 
+
+[https://en.m.wikipedia.org/wiki/ZX_Spectrum#/media/File%3AZXSpectrum48k.jpg]
+
+Must be
+* compact to be portable device
+* include small LCD to be usable standalone
+* IP67 and mount brackets for using console as industrial embeddable control panel
+* VESA mount for monitors backside (save space on table)
+
+== Applications ==
+* retro computer (required emulators for old platforms)
+* cheap portable netbook
+* industrial control panel/PLC
+* retail store equipment and banking terminals
