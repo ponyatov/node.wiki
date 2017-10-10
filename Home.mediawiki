@@ -31,3 +31,5 @@ Must be
 * industrial control panel/PLC
 * retail store equipment and banking terminals
 * smarthome controller
+
+== [[Project structure]] ==
