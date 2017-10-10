@@ -1,0 +1,4 @@
+'''Makefile'''
+
+'''emul/''' [[VM assembler/emulator]] for POSIX systems (Linux, Windows, MacOS)
+'''src/FORTH.4th''' [[ROM OS]]: [[FORTH]] source code in VM assembly (will be compiled to portable [[bytecode]])
