@@ -1,1 +1,6 @@
 VM implements bytecode interpreter bundled with very light programming language [[FORTH]]
+
+All code resides in <code>vm/</code> and was written in the max portable way, so you can run this system standalone on Linux and Windows computers.
+
+[[FORTH]] very light and simple inside, and gives the feel of old style home computer.
+BASIC was a bad idea: I don't remember any program not written in assembly (maybe C and cross compiled)
