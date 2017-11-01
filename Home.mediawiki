@@ -33,3 +33,4 @@ Must be
 * smarthome controller
 
 == [[Project structure]] ==
+=== [[VM|Virtual FORTH Machine]] ===
